@@ -81,7 +81,7 @@ not yet a Chrome extension and does not inspect live page content, redirects,
 certificates, or domain reputation. A browser extension can be a separate
 extension phase after this version is tested.
 
-##Live Demo
+## Live Demo
 
 Try the PhishCatcher application here:
 
