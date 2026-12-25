@@ -19,7 +19,7 @@ st.set_page_config(
 )
 
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / "models" / "phishing_model.joblib"
+MODEL_PATH = BASE_DIR / "phishing_model.joblib"
 
 # -----------------------------------
 # LOAD TRAINED MODEL
