@@ -80,3 +80,12 @@ This version is a local Streamlit application with local model inference. It is
 not yet a Chrome extension and does not inspect live page content, redirects,
 certificates, or domain reputation. A browser extension can be a separate
 extension phase after this version is tested.
+
+##Live Demo
+
+Try the PhishCatcher application here:
+
+https://phishcatchermlbasedphishingurldetection-b8y5xzcdgihldbqdvbrsb9.streamlit.app/
+
+
+
